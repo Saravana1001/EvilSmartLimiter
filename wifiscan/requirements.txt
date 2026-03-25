@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+psutil
+scapy
+pydivert
+flask-cors
+requests

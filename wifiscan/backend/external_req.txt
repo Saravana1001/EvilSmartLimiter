@@ -1,0 +1,2 @@
+npcap in winpcap compatible mode
+windivert
